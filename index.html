@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 5 - Student Registration Mini Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>Student Registration</h1>
+            <button id="themeToggleBtn" class="toggle-btn">Toggle Dark Mode</button>
+        </header>
+        <hr>
+
+        <div class="main-layout">
+            <section class="form-section">
+                <h2>Registration Form</h2>
+                <form id="registrationForm" novalidate>
+                    <div class="form-group">
+                        <label for="fullName">Full Name:</label>
+                        <input type="text" id="fullName" class="validate-field" placeholder="Enter full name">
+                        <span class="error-msg" id="fullNameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" class="validate-field" placeholder="Enter email address">
+                        <span class="error-msg" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="course">Selected Course:</label>
+                        <select id="course" class="validate-field">
+                            <option value="">-- Select a Course --</option>
+                            <option value="Full Stack Web Dev">Full Stack Web Dev</option>
+                            <option value="Data Science">Data Science</option>
+                            <option value="Computer Architecture">Computer Architecture</option>
+                        </select>
+                        <span class="error-msg" id="courseError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="city">City:</label>
+                        <input type="text" id="city" class="validate-field" placeholder="Enter city">
+                        <span class="error-msg" id="cityError"></span>
+                    </div>
+
+                    <div class="btn-group">
+                        <button type="submit" id="submitBtn">Register Student</button>
+                        <button type="reset" id="resetBtn">Reset Form</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="display-section">
+                <h2>Registered Students Record</h2>
+                <div id="noDataMessage">No students registered yet.</div>
+                <div id="studentCardsContainer" class="cards-grid"></div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
